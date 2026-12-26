@@ -788,18 +788,28 @@
       <div class="timeline">
         <div class="timeline-item">
           <span class="timeline-badge">A</span>
+          <h3>Affeerraa Laqanaa</h3>
+          <p>Iluu Green dudda booda<br />Mattuu (Metu)</p>
+        </div>
+        <div class="timeline-item">
+          <span class="timeline-badge">B</span>
+          <h3>Mana Misirrittii</h3>
+          <p>W/Poolisii A/Mattuu dudda-duuba<br />Mattuu (Metu)</p>
+        </div>
+        <div class="timeline-item">
+          <span class="timeline-badge">C</span>
           <h3>Waldaa (Church)</h3>
           <p>WKWWBMY Kattaa<br />Mattuu (Metu)</p>
         </div>
         <div class="timeline-item">
-          <span class="timeline-badge">B</span>
-          <h3>Affeerraa Laqanaa</h3>
-          <p>Iluu Green dudduubaa<br />Mattuu (Metu)</p>
-        </div>
-        <div class="timeline-item">
-          <span class="timeline-badge">C</span>
+          <span class="timeline-badge">D</span>
           <h3>Bakka Bashannanaa</h3>
           <p>Laga Soor<br />Mattuu (Metu)</p>
+        </div>
+        <div class="timeline-item">
+          <span class="timeline-badge">E</span>
+          <h3>Affeerraa Irbaataa</h3>
+          <p>Iluu Green dudda booda<br />Mattuu (Metu)</p>
         </div>
       </div>
     </section>
@@ -835,14 +845,16 @@
           id="venueMap"
           class="map-frame"
           loading="lazy"
-          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3140.8495426549553!2d35.572132473783526!3d8.311833699805042!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x17ab6b901ecb1f71%3A0x14b7a3b031665f14!2sEECMY%2FMetu%20Keta%20Congregation!5e1!3m2!1sen!2set!4v1798283871997!5m2!1sen!2set"
+           src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d515.8815599072342!2d35.583758799820664!3d8.307217365084465!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1sen!2set!4v1798316270134!5m2!1sen!2set"
           title="Kaartaa Bakka Sagantaa">
         </iframe>
 
         <div class="map-switch">
-          <button class="map-tab active" id="tab-church" onclick="switchMap('church')">Waldaa</button>
-          <button class="map-tab" id="tab-reception" onclick="switchMap('reception')">Laqana</button>
+          <button class="map-tab active" id="tab-lunch" onclick="switchMap('lunch')">Laqana</button>
+          <button class="map-tab" id="tab-bride" onclick="switchMap('bride')">Mana Misirrittii</button>
+          <button class="map-tab" id="tab-church" onclick="switchMap('church')">Waldaa</button>
           <button class="map-tab" id="tab-park" onclick="switchMap('park')">Bashannana</button>
+          <button class="map-tab" id="tab-dinner" onclick="switchMap('dinner')">Irbaata</button>
         </div>
       </div>
     </section>
@@ -1037,9 +1049,11 @@
 
     // 7. Kaartaa Jijjiiruu
     const MAPS = {
+      lunch: "https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d515.8815599072342!2d35.583758799820664!3d8.307217365084465!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1sen!2set!4v1798316270134!5m2!1sen!2set",
+      bride: "https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d488.48633505199575!2d35.57605194040631!3d8.312144751968336!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1sen!2set!4v1798316394079!5m2!1sen!2set",
       church: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3140.8495426549553!2d35.572132473783526!3d8.311833699805042!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x17ab6b901ecb1f71%3A0x14b7a3b031665f14!2sEECMY%2FMetu%20Keta%20Congregation!5e1!3m2!1sen!2set!4v1798283871997!5m2!1sen!2set",
-      reception: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d244.7455185853945!2d35.58369114645424!3d8.307117655897198!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x17ab6b2dbdcbeacf%3A0xd3abcd32d369f20a!2sIlu%20GREEN%20PENSION!5e1!3m2!1sen!2set!4v1798283962324!5m2!1sen!2set",
       park: "https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d785.2077263553441!2d35.595907763147224!3d8.314160508921258!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1sen!2set!4v1798284662320!5m2!1sen!2set",
+      dinner: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3140.886083453783!2d35.58137717378398!3d8.307269799871127!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x17ab6b2dbdcbeacf%3A0xd3abcd32d369f20a!2sIlu%20GREEN%20PENSION!5e1!3m2!1sen!2set!4v1798316527330!5m2!1sen!2set",
     };
     function switchMap(venue) {
       document.getElementById("venueMap").src = MAPS[venue];
